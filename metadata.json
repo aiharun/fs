@@ -1,0 +1,7 @@
+{
+  "name": "PersonaCraft AI",
+  "description": "A high-end character generation and roleplay application using Gemini 2.5 Flash Image. Define characters via JSON, maintain visual consistency across chats, and build a creative gallery.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
