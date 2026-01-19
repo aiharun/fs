@@ -41,7 +41,7 @@ const Sidebar: React.FC<SidebarProps> = ({ characters, activeId, onSelect, onAdd
       `}>
         <div className="p-6 pt-16 lg:pt-6">
           <h1 className="text-xl font-bold bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent">
-            PersonaCraft AI
+            WIDCraft
           </h1>
           <p className="text-xs text-zinc-500 mt-1 uppercase tracking-widest font-medium">Digital Persona Lab</p>
         </div>
@@ -69,8 +69,8 @@ const Sidebar: React.FC<SidebarProps> = ({ characters, activeId, onSelect, onAdd
                   key={char.id}
                   onClick={() => { onSelect(char.id); setIsOpen(false); }}
                   className={`group flex items-center gap-3 p-3 rounded-xl cursor-pointer transition-all ${activeId === char.id
-                      ? 'bg-white/10 text-white shadow-inner'
-                      : 'text-zinc-400 hover:bg-white/5'
+                    ? 'bg-white/10 text-white shadow-inner'
+                    : 'text-zinc-400 hover:bg-white/5'
                     }`}
                 >
                   <div className="w-12 h-12 rounded-lg bg-zinc-800 flex items-center justify-center overflow-hidden border border-white/5 shrink-0">

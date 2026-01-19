@@ -34,9 +34,9 @@ const App: React.FC = () => {
   // Persistence logic
   useEffect(() => {
     try {
-      const savedChars = localStorage.getItem('persona_lab_chars');
-      const savedMsgs = localStorage.getItem('persona_lab_msgs');
-      const savedGallery = localStorage.getItem('persona_lab_gallery');
+      const savedChars = localStorage.getItem('widcraft_chars');
+      const savedMsgs = localStorage.getItem('widcraft_msgs');
+      const savedGallery = localStorage.getItem('widcraft_gallery');
 
       if (savedChars) setCharacters(JSON.parse(savedChars));
       if (savedMsgs) setMessages(JSON.parse(savedMsgs));
@@ -69,16 +69,16 @@ const App: React.FC = () => {
         imageUrl: g.imageUrl?.startsWith('data:') ? '[generated]' : g.imageUrl
       }));
 
-      localStorage.setItem('persona_lab_chars', JSON.stringify(charsToSave));
-      localStorage.setItem('persona_lab_msgs', JSON.stringify(msgsToSave));
-      localStorage.setItem('persona_lab_gallery', JSON.stringify(galleryToSave));
+      localStorage.setItem('widcraft_chars', JSON.stringify(charsToSave));
+      localStorage.setItem('widcraft_msgs', JSON.stringify(msgsToSave));
+      localStorage.setItem('widcraft_gallery', JSON.stringify(galleryToSave));
     } catch (e: any) {
       console.warn('LocalStorage quota exceeded, clearing old data...', e);
       // On quota error, try to clear and save minimal data
       try {
-        localStorage.removeItem('persona_lab_msgs');
-        localStorage.removeItem('persona_lab_gallery');
-        localStorage.setItem('persona_lab_chars', JSON.stringify(
+        localStorage.removeItem('widcraft_msgs');
+        localStorage.removeItem('widcraft_gallery');
+        localStorage.setItem('widcraft_chars', JSON.stringify(
           characters.map(c => ({ ...c, avatarUrl: undefined }))
         ));
       } catch (e2) {
@@ -179,7 +179,7 @@ const App: React.FC = () => {
                 <UserCircle2 size={64} className="text-zinc-600" strokeWidth={1} />
               </div>
             </div>
-            <h2 className="text-4xl font-extrabold mb-4 tracking-tight">PersonaCraft Pro</h2>
+            <h2 className="text-4xl font-extrabold mb-4 tracking-tight">WIDCraft Pro</h2>
             <p className="text-zinc-500 max-w-sm mb-10 leading-relaxed text-lg">
               Nanobanana Pro ile detaylı karakterler yaratın ve onları en gerçekçi halleriyle canlandırın.
             </p>

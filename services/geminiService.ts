@@ -3,7 +3,7 @@ import { GoogleGenAI } from "@google/genai";
 import { Character } from "../types";
 
 /**
- * PersonaCraft Pro - Görsel Süreklilik ve Yüz Değiştirme Servisi
+ * WIDCraft Pro - Görsel Süreklilik ve Yüz Değiştirme Servisi
  */
 
 const getIdentitySpec = (obj: any): string => {

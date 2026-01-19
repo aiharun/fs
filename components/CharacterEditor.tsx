@@ -155,7 +155,7 @@ const CharacterEditor: React.FC<CharacterEditorProps> = ({ onSave, initialData }
   };
 
   return (
-    <div className="flex-1 flex flex-col lg:flex-row h-full overflow-hidden">
+    <div className="flex-1 flex flex-col lg:flex-row h-full overflow-y-auto lg:overflow-hidden">
       <div className="flex-1 flex flex-col border-r border-white/5 bg-zinc-950">
         <div className="p-3 sm:p-4 border-b border-white/5 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 bg-zinc-900/30">
           <div className="flex items-center gap-2">
